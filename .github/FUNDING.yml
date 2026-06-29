@@ -1,4 +1,3 @@
-# Replace with your GitHub username
 github: ahmedthebest31
-# Custom funding URLs
-custom: ["https://www.paypal.com/paypalme/ahmedthebest31"]
+custom:
+  - "https://www.paypal.com/paypalme/ahmedthebest31"

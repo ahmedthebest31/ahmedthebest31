@@ -8,6 +8,11 @@
   </a>
 </p>
 
+<details open>
+<summary><strong>Full Terminal Profile</strong> (click to collapse)</summary>
+
+<br>
+
 ```bash
 # 👤 USER IDENTIFICATION
 _> whoami
@@ -61,15 +66,9 @@ _> tail -n 5 work_history.log
   [2016-Present] Content Creator @ YouTube
   > Founder of the leading tech channel for the blind in MENA (18K+ Subs).
 ```
+</details>
 
-<div align="center">
-
-### 📊 GITHUB CONTRIBUTION GRID
-`_> ./show_activity_graph.sh`
-
-<div align="center">
-
-### 📊 GITHUB CONTRIBUTION GRID
+### 📊 GITHUB ACTIVITY
 `_> ./show_activity_graph.sh`
 
 <br>
@@ -82,9 +81,12 @@ _> tail -n 5 work_history.log
 
 <br>
 
-<img src="https://raw.githubusercontent.com/ahmedthebest31/ahmedthebest31/output/github-contribution-grid-snake.svg" alt="Snake game animation played over the contribution history graph" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmedthebest31/ahmedthebest31/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmedthebest31/ahmedthebest31/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake game animation played over the contribution history graph" src="https://raw.githubusercontent.com/ahmedthebest31/ahmedthebest31/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 
-</div>
 <br>
 ```bash
 # 📫 CONNECT & SUPPORT
@@ -92,6 +94,8 @@ _> ./contact_me.sh
 
   Email:    ahmedthebest31@gmail.com
   LinkedIn: linkedin.com/in/ahmedthebest
+  YouTube:  youtube.com/@ahmedthebest
+  Udemy:    udemy.com/user/ahmedsamy-10
   Support:  Click the "Sponsor" button above (PayPal)
   
 _> echo "Exiting... Have a nice day!"
