@@ -1,77 +1,49 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=20C20E&center=true&vCenter=true&width=435&lines=_%3E+Hello,+World!;_%3E+I+am+Ahmed+Samy;_%3E+Senior+Software+Engineer;_%3E+Accessibility+Advocate" alt="Animated text: Hello, World! I am Ahmed Samy; Senior Software Engineer; Accessibility Advocate" />
-</div>
+# Ahmed Samy El-khouly
 
-<details open>
-<summary><strong>Full Terminal Profile</strong> (click to collapse)</summary>
+Senior Software Engineer and Accessibility Consultant. Accessible, lightweight tools in Rust, C#, Python and on the web.
 
-<br>
+## `whoami`
 
-```bash
-# USER IDENTIFICATION
-_> whoami
-  Name:       Ahmed Samy Hassen El-Khouly
-  Role:       Senior Software Engineer | Accessibility Consultant | Content Creator
-  Location:   Minuf, Egypt
-  Awards:     Winner of Global IT Challenge (GITC) 2024
-  Status:     Online
+I'm blind, so I build the tools I need first and give them away: an NVDA add-on that makes navigation audible, a clipboard tool for the fields that refuse paste, a file server that needs nothing installed on the other device.
 
-# BIO & MISSION
-_> cat about_me.txt
-  "I am an award-winning Software Engineer and Accessibility Advocate with a unique edge.
-  I don't just write code; I bridge the gap between complex technology and accessibility.
+If a feature can't be driven from the keyboard and spoken by a screen reader, it isn't finished.
 
-  From building Native Android apps and configuring Linux servers via CLI, to managing
-  game distribution deals in the Middle East and teaching 20,000+ subscribers on YouTube.
-  I believe in open-source, inclusive tech, and the power of the terminal."
+1st place worldwide, Global IT Challenge (GITC) 2024.
 
-# TECHNICAL ARSENAL
-_> cat /etc/skills.conf
+## `ls ~/skills`
 
-  [PROGRAMMING_LANGUAGES]
-  |-- Python (Advanced Automation & Scripting)
-  |-- Go (Golang) & C# (System & Backend)
-  |-- JavaScript / TypeScript
-  `-- Kotlin (Native Android / Jetpack Compose)
+- **Rust**: the PureLink core, shared by the desktop app, the Android app and a browser extension.
+- **C#**: the Windows tools, including Zajel.
+- **Python**: naqlink's server and the NVDA add-ons.
+- **Kotlin and Jetpack Compose**: three Android apps on Google Play.
+- **TypeScript, JavaScript, React, Next.js, Node.js, Express**: the web.
+- **PostgreSQL, Tailwind, HTML, CSS, WordPress**: the rest of the web stack.
+- **Arch Linux and Debian**: the systems I work in.
+- **Docker, GitHub Actions, Bash**: build and release.
+- **Cloudflare Pages and VPS**: deployment.
+- **SSH hardening, UFW**: server security.
+- **NVDA add-ons, Orca, WCAG testing**: accessibility.
 
-  [WEB_STACK_TRENDS]
-  |-- Stack:    PERN (PostgreSQL, Express, React, Node.js)
-  |-- CMS:      WordPress (Advanced Customization)
-  `-- Frontend: HTML5, CSS3, Tailwind, Next.js
+## `git log --oneline -- work`
 
-  [SYSTEM_OPERATIONS]
-  |-- OS:       Arch Linux / Debian / Windows (WSL2 Expert)
-  |-- DevOps:   Docker, GitHub Actions (CI/CD), Bash Scripting
-  |-- Security: SSH Hardening, VPS Deployment, UFW Firewalls
-  `-- Access:   NVDA Add-on Dev, Orca, Accessibility Testing
-
-# PROFESSIONAL LOGS
-_> tail -n 5 work_history.log
-
-  [2025-Present] Game Distribution Agent @ Prudence Interactive (China/Remote)
-  > Leading game promotion & localization strategies for the MENA region.
-
-  [2024-2025] Programming Instructor @ Nour Almarefah (KSA/Remote)
-  > Mentoring students in Python & Web Development.
-
-  [2020-Present] Senior Instructor @ Udemy
-  > Top-rated instructor (4.8/5) teaching Linux, Security, and Coding.
-
-  [2016-Present] Content Creator @ YouTube
-  > Founder of the leading tech channel for the blind in the Arab world (20K+ subs).
+```text
+2024-2025   Programming Instructor, Nour Almarefah (KSA, remote)
+2020-now    Senior Instructor, Udemy (4.8/5)
+2016-now    Content Creator, YouTube (20K+ subscribers)
 ```
 
-</details>
+## `ls ~/projects`
 
-```bash
-# CONNECT & SUPPORT
-_> ./contact_me.sh
+- [naqlink](https://github.com/ahmedthebest31/naqlink): LAN file sharing that runs in any browser. Nothing to install on the phone or the TV on the other side.
+- [Zajel](https://github.com/ahmedthebest31/Zajel): a 63.5 KB accessible cURL GUI for Windows.
+- [ClipType](https://github.com/ahmedthebest31/ClipType): types the clipboard as real keystrokes, for the fields and editors that block paste.
+- [navSounds](https://github.com/ahmedthebest31/navsounds): NVDA add-on with navigation and typing sounds.
+- [PureLink](https://github.com/ahmedthebest31/PureLink): strips tracking from links. One Rust core behind the desktop app, the Android app and a browser extension.
 
-  Email:    ahmedthebest31@gmail.com
-  LinkedIn: linkedin.com/in/ahmedthebest
-  YouTube:  youtube.com/@ahmedthebest
-  Udemy:    udemy.com/user/ahmedsamy-10
-  Support:  paypal.com/paypalme/ahmedthebest31
+## `cat contact`
 
-_> echo "Exiting... Have a nice day!"
-```
+- **Email** [ahmedthebest31@gmail.com](mailto:ahmedthebest31@gmail.com)
+- **LinkedIn** [linkedin.com/in/ahmedthebest](https://www.linkedin.com/in/ahmedthebest)
+- **YouTube** [youtube.com/@ahmedthebest](https://www.youtube.com/@ahmedthebest)
+- **Udemy** [udemy.com/user/ahmedsamy-10](https://www.udemy.com/user/ahmedsamy-10/)
+- **Support** [paypal.com/paypalme/ahmedthebest31](https://www.paypal.com/paypalme/ahmedthebest31)
