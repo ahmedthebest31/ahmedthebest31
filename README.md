@@ -46,4 +46,4 @@ If a feature can't be driven from the keyboard and spoken by a screen reader, it
 - **LinkedIn** [linkedin.com/in/ahmedthebest](https://www.linkedin.com/in/ahmedthebest)
 - **YouTube** [youtube.com/@ahmedthebest](https://www.youtube.com/@ahmedthebest)
 - **Udemy** [udemy.com/user/ahmedsamy-10](https://www.udemy.com/user/ahmedsamy-10/)
-- **Support** [paypal.com/paypalme/ahmedthebest31](https://www.paypal.com/paypalme/ahmedthebest31)
+- **Support** [PayPal](https://www.paypal.com/paypalme/ahmedthebest31) or [InstaPay](https://ipn.eg/S/ahmedsamyelkhouly/instapay/1KWwcR)
